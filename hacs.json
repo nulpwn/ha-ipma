@@ -1,0 +1,9 @@
+{
+  "name": "IPMA Multi-Warning Tracker",
+  "content_in_root": false,
+  "filename": "ipma-multiwarning",
+  "render_readme": true,
+  "homeassistant": "2024.1.0",
+  "zip_release": false,
+  "hide_default_branch": false
+}
